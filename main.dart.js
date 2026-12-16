@@ -11692,11 +11692,11 @@ switch(a.f.a){case 0:case 1:s=a.w>0
 r=a.y>0
 if(s&&r)return B.abu
 if(s)return B.abs
-if(r)return B.abo
+if(r)return B.abp
 return B.J8
 case 4:return B.J8
 case 3:return A.d91(a)
-case 7:return B.abr
+case 7:return B.abo
 case 9:return B.abl
 case 2:return a.ga5m().cN(0,new A.blZ())?B.abt:B.abm
 case 8:return B.J7
@@ -11705,8 +11705,8 @@ d91(a){var s,r,q,p
 A:for(s=a.gc6y(),r=J.aE(s.a),s=new A.ir(r,s.b,s.$ti.i("ir<1>"));s.t();){q=r.gG(r)
 p=q.c
 if(!(p===B.Fc||p===B.Fd||p===B.Fe))continue A
-switch(A.cGQ(q)){case B.xg:case B.xh:case B.xi:return B.abq
-case B.xj:return B.abp
+switch(A.cGQ(q)){case B.xg:case B.xh:case B.xi:return B.abr
+case B.xj:return B.abq
 case B.xk:return B.abn
 case null:case void 0:continue A}}return B.J7},
 o8:function o8(a,b,c,d){var _=this
@@ -13067,10 +13067,10 @@ break A}if(B.w_===a||B.vZ===a||B.EB===a){s=B.q9
 break A}s=null}return s},
 dnS(a){var s
 A:{if(B.J8===a){s=B.uQ
-break A}if(B.abs===a||B.abo===a||B.abu===a||B.abl===a||B.abm===a){s=B.nP
-break A}if(B.abq===a){s=B.CJ
-break A}if(B.abp===a){s=B.al1
-break A}if(B.abn===a||B.abr===a){s=B.nQ
+break A}if(B.abs===a||B.abp===a||B.abu===a||B.abl===a||B.abm===a){s=B.nP
+break A}if(B.abr===a){s=B.CJ
+break A}if(B.abq===a){s=B.al1
+break A}if(B.abn===a||B.abo===a){s=B.nQ
 break A}if(B.abt===a){s=B.al0
 break A}if(B.J7===a||B.J6===a){s=B.q9
 break A}s=null}return s},
@@ -100380,7 +100380,7 @@ m=A.bow(j.a)
 return A.nx(A.K(k,A.c(m,k,k,k,k,k,k,k,k,A.B(k,k,r?B.Ek:B.vr,k,k,k,k,k,k,k,B.rS,k,k,k,B.G,k,k,!0,k,k,k,k,k,k,k,k),k,k,k,k,k,k),B.u,k,k,new A.O(p,k,k,n,k,k,k,B.y),k,k,k,k,B.Qa,k,k,k),q+" #"+s+o,k,k)}}
 A.aks.prototype={
 A(a){var s=null,r=new A.aY7(this),q=new A.aY8(),p=this.c,o=t.p,n=q.$1(A.a([A.c(r.$2("Punch colours:","\u0623\u0644\u0648\u0627\u0646 \u0627\u0644\u0628\u0635\u0645\u0629:"),s,s,s,s,s,s,s,s,B.hQ,s,s,s,s,s,s),new A.Eu(s,new A.a6j(A.at(2000,1,1,9,0,0,0,0),!0,0),p,s),A.c(r.$2("time from an approved missing-punch request","\u0648\u0642\u062a \u0645\u0646 \u0637\u0644\u0628 \u0646\u0633\u064a\u0627\u0646 \u0628\u0635\u0645\u0629 \u0645\u0639\u062a\u0645\u062f"),s,s,s,s,s,s,s,s,B.hQ,s,s,s,s,s,s),new A.Eu(s,new A.a6j(A.at(2000,1,1,11,0,0,0,0),!1,0),p,s),A.c(r.$2("time from a pending request","\u0648\u0642\u062a \u0645\u0646 \u0637\u0644\u0628 \u0645\u0639\u0644\u0642"),s,s,s,s,s,s,s,s,B.hQ,s,s,s,s,s,s),new A.Eu(A.at(2000,1,1,17,5,0,0,0),s,p,s),A.c(r.$2("machine punch","\u0628\u0635\u0645\u0629 \u0627\u0644\u062c\u0647\u0627\u0632"),s,s,s,s,s,s,s,s,B.hQ,s,s,s,s,s,s)],o))
-p=p?"\u0628\u062f\u0648\u0646 \u0623\u062c\u0631 \xd72 \xb7 \u063a\u064a\u0627\u0628":"Unpaid \xd72 \xb7 absence"
+p=p?"\u0628\u062f\u0648\u0646 \u0623\u062c\u0631 \xd72":"Unpaid \xd72"
 return A.H(A.a([n,B.a1,q.$1(A.a([new A.ra(p,B.nQ,!0,s,s),A.c(r.$2("Dotted frame: a pending request touches this day. The effect shown is how the day stands now and may change once the request is decided.","\u0625\u0637\u0627\u0631 \u0645\u0646\u0642\u0637: \u064a\u0648\u062c\u062f \u0637\u0644\u0628 \u0645\u0639\u0644\u0642 \u0639\u0644\u0649 \u0647\u0630\u0627 \u0627\u0644\u064a\u0648\u0645. \u0627\u0644\u0623\u062b\u0631 \u0627\u0644\u0645\u0639\u0631\u0648\u0636 \u0647\u0648 \u0627\u0644\u0648\u0636\u0639 \u0627\u0644\u062d\u0627\u0644\u064a \u0648\u0642\u062f \u064a\u062a\u063a\u064a\u0631 \u0628\u0639\u062f \u0627\u0644\u0628\u062a \u0641\u064a \u0627\u0644\u0637\u0644\u0628."),s,s,s,s,s,s,s,s,B.hQ,s,s,s,s,s,s)],o))],o),B.A,B.i,B.N,0,B.x)}}
 A.aY7.prototype={
 $2(a,b){return this.a.c?b:a},
@@ -260626,11 +260626,11 @@ B.abl=new A.o8("Paid 50% \xb7 missing punch","\u0645\u062f\u0641\u0648\u0639 50%
 B.abm=new A.o8("Not paid \xb7 no OT request","\u063a\u064a\u0631 \u0645\u062f\u0641\u0648\u0639 \xb7 \u0628\u062f\u0648\u0646 \u0637\u0644\u0628 \u0625\u0636\u0627\u0641\u064a",10,"notPaidNoOt")
 B.J6=new A.o8("\u2014","\u2014",12,"none")
 B.abn=new A.o8("Unpaid","\u0628\u062f\u0648\u0646 \u0623\u062c\u0631",6,"unpaid")
-B.abo=new A.o8("Paid \u2212 early leave \xd71.5","\u0645\u062f\u0641\u0648\u0639 \u2212 \u0627\u0644\u0627\u0646\u0635\u0631\u0627\u0641 \u0627\u0644\u0645\u0628\u0643\u0631 \xd71.5",2,"paidMinusEarly")
-B.abp=new A.o8("Paid 75% \xb7 sick leave","\u0645\u062f\u0641\u0648\u0639 75% \xb7 \u0625\u062c\u0627\u0632\u0629 \u0645\u0631\u0636\u064a\u0629",5,"sickPaid75")
+B.abo=new A.o8("Unpaid \xd72","\u0628\u062f\u0648\u0646 \u0623\u062c\u0631 \xd72",7,"unpaidAbsence")
+B.abp=new A.o8("Paid \u2212 early leave \xd71.5","\u0645\u062f\u0641\u0648\u0639 \u2212 \u0627\u0644\u0627\u0646\u0635\u0631\u0627\u0641 \u0627\u0644\u0645\u0628\u0643\u0631 \xd71.5",2,"paidMinusEarly")
+B.abq=new A.o8("Paid 75% \xb7 sick leave","\u0645\u062f\u0641\u0648\u0639 75% \xb7 \u0625\u062c\u0627\u0632\u0629 \u0645\u0631\u0636\u064a\u0629",5,"sickPaid75")
 B.J7=new A.o8("Check schedule","\u0631\u0627\u062c\u0639 \u0627\u0644\u062c\u062f\u0648\u0644",11,"checkSchedule")
-B.abq=new A.o8("Paid leave","\u0625\u062c\u0627\u0632\u0629 \u0645\u062f\u0641\u0648\u0639\u0629",4,"paidLeave")
-B.abr=new A.o8("Unpaid \xd72 \xb7 absence","\u0628\u062f\u0648\u0646 \u0623\u062c\u0631 \xd72 \xb7 \u063a\u064a\u0627\u0628",7,"unpaidAbsence")
+B.abr=new A.o8("Paid leave","\u0625\u062c\u0627\u0632\u0629 \u0645\u062f\u0641\u0648\u0639\u0629",4,"paidLeave")
 B.abs=new A.o8("Paid \u2212 late \xd71.5","\u0645\u062f\u0641\u0648\u0639 \u2212 \u0627\u0644\u062a\u0623\u062e\u064a\u0631 \xd71.5",1,"paidMinusLate")
 B.J8=new A.o8("Full pay","\u0623\u062c\u0631 \u0643\u0627\u0645\u0644",0,"fullPay")
 B.abt=new A.o8("Overtime pay","\u0623\u062c\u0631 \u0625\u0636\u0627\u0641\u064a",9,"overtimePay")
